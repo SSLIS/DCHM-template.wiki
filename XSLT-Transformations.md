@@ -26,7 +26,7 @@ This process can be sped up a little bit by clicking `Duplicate`, rather than `N
 
 Once you have all your scenarios set up, be sure to select them (check marks), and hit 'Apply Associated`. This will apply all your transformations scenarios at once. 
 
-*IMPORTANT!* This action (applying the transformation scenarios) will overwrite your existing index.html, diplomatic.xml, reading.xml, and toplayer.xml files! Of course, if you have been versioning your progress and committing regularly, you should still be able to recover your old files, if you would need to.
+*IMPORTANT!* This action (applying the transformation scenarios) will overwrite your existing `index.html`, `diplomatic.xml`, `reading.xml`, and `toplayer.xml` files! Of course, if you have been versioning your progress and committing regularly, you should still be able to recover your old files, if you would need to.
 
 
 
