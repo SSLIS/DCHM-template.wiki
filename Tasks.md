@@ -2,14 +2,8 @@
 
 1. Visit [the front page of this repository](https://github.com/WoutDLN/DCHM-template)
 2. Click on the green button saying `Use this template`
-3. You now have a version of it on your account!
-
-# Rename your repository
-
-1. Go to your account
-2. Find your new repository
-3. Find the `Settings` button
-4. Rename your repository to something more personal
+3. Choose a name for your own project.
+4. You now have a version of it on your account!
 
 # Clone your repository
 
