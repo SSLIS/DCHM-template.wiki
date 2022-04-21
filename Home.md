@@ -13,7 +13,20 @@ So if you are in the same boat, they might be useful to you too.
 Another video lecture to accompany this repository and its instructions is currently in development.
 
 For more advanced users, the template also includes [some XSL Transformation Scenarios](https://github.com/WoutDLN/DCHM-template/tree/main/docs/assets/xsl) that automatically transform [TEI-XML transcriptions like this example](https://github.com/WoutDLN/DCHM-template/blob/7c23fbf9b91c4a429868a0e95ba4494cf7cab830/collection/tei/DCHM_example.xml) into [a set of HTML pages like the ones in this directory](https://github.com/WoutDLN/DCHM-template/tree/main/docs). 
-This wiki also includes [a set of instructions on how to configure oXygen to make these transformations](https://github.com/WoutDLN/DCHM-template/wiki/XSLT-Transformations), in case you want to change the TEI-XML file, or the transformation scenarios to fit your own use case.
+This wiki also includes [a set of instructions on how to configure [oXygen](https://www.oxygenxml.com) to make these transformations](https://github.com/WoutDLN/DCHM-template/wiki/XSLT-Transformations), in case you want to change the TEI-XML file, or the transformation scenarios to fit your own use case.
+
+## Community Standards
+As you might have noticed by [comparing commits 14 through 18 in this repository](https://github.com/WoutDLN/DCHM-template/compare/6d40a75...7c23fbf), I was struggling with the question whether or not to add community standard files to the repository, like adding a code of conduct, instructions on how to contribute, or issue templates.
+After some consideration and testing, I decided against adding these to the repository, because I believe they clutter the template.
+If I added them, it would have meant that when people fork the template, they also copy these files. 
+But while the would apply to my template, they might not apply to their implementation of it. 
+Someone who is unfamiliar with code of conduct files, for example, might just keep my version, not knowing what it is for, and leave it unchanged. 
+This is problematic, because the code of conduct would have mentioned me as a point of contact, and might not reflect the way in which the forker would like to respond to specific behaviours.
+Above all else, documents such as codes of conduct require careful consideration, and become meaningless if the responsible party is not prepared to put them into action. 
+
+For now, my solution to this problem is to keep any community standard files that are not purely functional (such as the LICENSE) out of the repository itself, and move them to the wiki instead. 
+Here, you can read our [code of conduct](https://github.com/WoutDLN/DCHM-template/wiki/Code-of-Conduct) and [learn more about how you could contribute to the repository](https://github.com/WoutDLN/DCHM-template/wiki/Contributing).
+
 
 ## About the Developer
 This repository was originally developed as a teaching tool by [Wout Dillen](https://github.com/WoutDLN). 
