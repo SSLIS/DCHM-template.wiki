@@ -13,7 +13,7 @@ So if you are in the same boat, they might be useful to you too.
 Another video lecture to accompany this repository and its instructions is currently in development.
 
 For more advanced users, the template also includes [some XSL Transformation Scenarios](https://github.com/WoutDLN/DCHM-template/tree/main/docs/assets/xsl) that automatically transform [TEI-XML transcriptions like this example](https://github.com/WoutDLN/DCHM-template/blob/7c23fbf9b91c4a429868a0e95ba4494cf7cab830/collection/tei/DCHM_example.xml) into [a set of HTML pages like the ones in this directory](https://github.com/WoutDLN/DCHM-template/tree/main/docs). 
-This wiki also includes [a set of instructions on how to configure [oXygen](https://www.oxygenxml.com) to make these transformations](https://github.com/WoutDLN/DCHM-template/wiki/XSLT-Transformations), in case you want to change the TEI-XML file, or the transformation scenarios to fit your own use case.
+This wiki also includes [a set of instructions on how to configure oXygen to make these transformations](https://github.com/WoutDLN/DCHM-template/wiki/XSLT-Transformations), in case you want to change the TEI-XML file, or the transformation scenarios to fit your own use case.
 
 ## Community Standards
 As you might have noticed by [comparing commits 14 through 18 in this repository](https://github.com/WoutDLN/DCHM-template/compare/6d40a75...7c23fbf), I was struggling with the question whether or not to add community standard files to the repository, like adding a code of conduct, instructions on how to contribute, or issue templates.
