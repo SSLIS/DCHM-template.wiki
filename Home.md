@@ -19,7 +19,7 @@ This wiki also includes [a set of instructions on how to configure oXygen to mak
 As you might have noticed by [comparing commits 14 through 18 in this repository](https://github.com/WoutDLN/DCHM-template/compare/6d40a75...7c23fbf), I was struggling with the question whether or not to add community standard files to the repository, like adding a code of conduct, instructions on how to contribute, or issue templates.
 After some consideration and testing, I decided against adding these to the repository, because I believe they clutter the template.
 If I added them, it would have meant that when people fork the template, they also copy these files. 
-But while the would apply to my template, they might not apply to their implementation of it. 
+But while these files apply to _my template_, they might not apply to _their implementation of the template_. 
 Someone who is unfamiliar with code of conduct files, for example, might just keep my version, not knowing what it is for, and leave it unchanged. 
 This is problematic, because the code of conduct would have mentioned me as a point of contact, and might not reflect the way in which the forker would like to respond to specific behaviours.
 Above all else, documents such as codes of conduct require careful consideration, and become meaningless if the responsible party is not prepared to put them into action. 
