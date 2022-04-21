@@ -28,7 +28,7 @@ For now, my solution to this problem is to keep any community standard files tha
 Here, you can read our [code of conduct](https://github.com/WoutDLN/DCHM-template/wiki/Code-of-Conduct) and [learn more about how you could contribute to the repository](https://github.com/WoutDLN/DCHM-template/wiki/Contributing).
 
 ## About the Developer
-This repository was originally developed as a teaching tool by [Wout Dillen](https://github.com/WoutDLN). 
+This repository was originally developed by [Wout Dillen](https://github.com/WoutDLN) as a teaching tool in the Digitising Cultural Heritage Materials course. 
 Wout currently works as a Senior Lecturer in Library and Information Science at the [University of Borås](https://www.hb.se/), Sweden. 
 He is also the Secretary of the [European Society of Textual Scholarship (ESTS)](https://textualscholarship.eu/), and part of the Executive Board of the [DH Benelux community](https://dhbenelux.org/). 
 He is also the General editor of the ESTS's journal [_Variants_](https://journals.openedition.org/variants/), and one of the editors of the [_DH Benelux Journal_](https://journal.dhbenelux.org/) – both Open Access publications.  
