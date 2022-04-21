@@ -1,1 +1,23 @@
-Welcome to the DCHM-template wiki!
+Welcome to the DCHM-template wiki! 
+
+This is a template that was specifically designed to help students of the Digitising Cultural Heritage Materials (DCHM) course at the [University of Borås](https://www.hb.se) publish their digitisation projects online with GitHub Pages.
+But it can be used by anyone who wants to try GitHub Pages to publishing a simple HTML-based website.
+
+## How to use this repository
+[The instructions on how to use this template can be found on our Tasks page](https://github.com/WoutDLN/DCHM-template/wiki/Tasks).
+The instructions are designed to have a low threshold, but they do presuppose some familiarity with basic git and GitHub commands.
+If concepts like `fork`, `commit`, `push`, and `pull request` are unfamiliar to you, do check out [my pizzaParty repository](https://github.com/WoutDLN/pizzaParty).
+That repository includes links to [an introductory video lecture](https://play.hb.se/media/0_mvgov641) and [a set of exercises](https://github.com/WoutDLN/pizzaParty/wiki) that were designed to teach the DCHM students (or anyone who is interested to learn) the basics of git and GitHub, which they would need to get started with this repository. 
+So if you are in the same boat, they might be useful to you too.
+
+Another video lecture to accompany this repository and its instructions is currently in development.
+
+For more advanced users, the template also includes [some XSL Transformation Scenarios](https://github.com/WoutDLN/DCHM-template/tree/main/docs/assets/xsl) that automatically transform [TEI-XML transcriptions like this example](https://github.com/WoutDLN/DCHM-template/blob/7c23fbf9b91c4a429868a0e95ba4494cf7cab830/collection/tei/DCHM_example.xml) into [a set of HTML pages like the ones in this directory](https://github.com/WoutDLN/DCHM-template/tree/main/docs). 
+This wiki also includes [a set of instructions on how to configure oXygen to make these transformations](https://github.com/WoutDLN/DCHM-template/wiki/XSLT-Transformations), in case you want to change the TEI-XML file, or the transformation scenarios to fit your own use case.
+
+## About the Developer
+This repository was originally developed as a teaching tool by [Wout Dillen](https://github.com/WoutDLN). 
+Wout currently works as a Senior Lecturer in Library and Information Science at the [University of Borås](https://www.hb.se/), Sweden. 
+He is also the Secretary of the [European Society of Textual Scholarship (ESTS)](https://textualscholarship.eu/), and part of the Executive Board of the [DH Benelux community](https://dhbenelux.org/). 
+He is also the General editor of the ESTS's journal [_Variants_](https://journals.openedition.org/variants/), and one of the editors of the [_DH Benelux Journal_](https://journal.dhbenelux.org/) – both Open Access publications.  
+ 
