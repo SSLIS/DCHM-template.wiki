@@ -24,9 +24,8 @@ Someone who is unfamiliar with code of conduct files, for example, might just ke
 This is problematic, because the code of conduct would have mentioned me as a point of contact, and might not reflect the way in which the forker would like to respond to specific behaviours.
 Above all else, documents such as codes of conduct require careful consideration, and become meaningless if the responsible party is not prepared to put them into action. 
 
-For now, my solution to this problem is to keep any community standard files that are not purely functional (such as the LICENSE) out of the repository itself, and move them to the wiki instead. 
+For now, my solution to this problem is to keep any community standard files that are not purely functional (such as [the repository's LICENSE](https://github.com/WoutDLN/DCHM-template/blob/7c23fbf9b91c4a429868a0e95ba4494cf7cab830/LICENSE)) out of the repository itself, and move them to the wiki instead. 
 Here, you can read our [code of conduct](https://github.com/WoutDLN/DCHM-template/wiki/Code-of-Conduct) and [learn more about how you could contribute to the repository](https://github.com/WoutDLN/DCHM-template/wiki/Contributing).
-
 
 ## About the Developer
 This repository was originally developed as a teaching tool by [Wout Dillen](https://github.com/WoutDLN). 
