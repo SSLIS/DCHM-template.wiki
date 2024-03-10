@@ -24,8 +24,14 @@ Someone who is unfamiliar with code of conduct files, for example, might just ke
 This is problematic, because the code of conduct would have mentioned me as a point of contact, and might not reflect the way in which the forker would like to respond to specific behaviours.
 Above all else, documents such as codes of conduct require careful consideration, and become meaningless if the responsible party is not prepared to put them into action. 
 
-For now, my solution to this problem is to keep any community standard files that are not purely functional (such as [the repository's LICENSE](https://github.com/WoutDLN/DCHM-template/blob/7c23fbf9b91c4a429868a0e95ba4494cf7cab830/LICENSE)) out of the repository itself, and move them to the wiki instead. 
+My initial solution to this problem was to keep any community standard files that are not purely functional (such as [the repository's LICENSE](https://github.com/WoutDLN/DCHM-template/blob/7c23fbf9b91c4a429868a0e95ba4494cf7cab830/LICENSE)) out of the repository itself, and move them to the wiki instead. 
 Here, you can read our [code of conduct](https://github.com/WoutDLN/DCHM-template/wiki/Code-of-Conduct) and [learn more about how you could contribute to the repository](https://github.com/WoutDLN/DCHM-template/wiki/Contributing).
+
+Since then, however, I have learned how to I can use GitHub Actions to automatically remove certain files (and modify others) from the user's repository as soon as they use my template to create their own repository. 
+[This solution has been implemented on March 10, 2024.](https://github.com/SSLIS/DCHM-template/commit/d5fc0e31da917fb93f4c0e49e4360029de6ceffe). 
+Doing so fixed [Issue 3](https://github.com/SSLIS/DCHM-template/issues/3), which acknowledged that the initial solution was not ideal, because some files (like the [LICENSE](https://github.com/WoutDLN/DCHM-template/blob/main/LICENSE)) can't just be moved to the wiki.
+Similarly, this solution also allowed us to reintroduce the `.zenodo.json` metadata, which substantially improves the Zenodo archiving functionality.
+More information on the effects of this solution on the overall usability of the template can be found [in the README file](https://github.com/SSLIS/DCHM-template#a-note-on-using-the-template). 
 
 ## About the Developer
 This repository was originally developed by [Wout Dillen](https://github.com/WoutDLN) as a teaching tool in the Digitising Cultural Heritage Materials course at the [University of Borås](https://www.hb.se/), where he currently works as a Senior Lecturer in Library and Information Science. 
